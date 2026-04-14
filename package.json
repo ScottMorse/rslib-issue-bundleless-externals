@@ -1,20 +1,19 @@
 {
   "name": "rslib-bundleless-externals",
   "module": "index.ts",
+  "scripts": {
+    "build": "rslib build",
+    "dev": "rslib dev"
+  },
   "devDependencies": {
     "@rslib/core": "^0.21.0",
     "@types/bun": "latest",
-    "@types/shell-quote": "^1.7.5",
-    "rslib": "^0.0.10"
+    "@types/shell-quote": "^1.7.5"
   },
   "peerDependencies": {
     "typescript": "^5"
   },
   "private": true,
-  "scripts": {
-    "build": "rslib build",
-    "dev": "rslib dev"
-  },
   "type": "module",
   "dependencies": {
     "shell-quote": "^1.8.3",
